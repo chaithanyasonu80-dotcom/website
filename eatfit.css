@@ -1,0 +1,91 @@
+*{padding: 0%;
+margin: 0%;
+}
+
+.project{
+    .navbar{
+        border-bottom: 1px solid black;
+        a{
+            
+                text-decoration: none;
+            margin-left: 50px;
+            
+            
+            
+        }
+        #home{
+            margin-left: 700px;
+        }
+        #instagram{
+            margin-left: 300px;
+        }
+    }
+    .tittle{
+        margin-left: 700px;
+        color: rgb(22, 22, 73);
+        font-size: 40px;
+        a{
+            text-decoration: none;
+        }
+    }
+    .subnavbar{
+        margin-bottom: 20px;
+        text-align: center;
+        text-transform: capitalize;
+        font-size: 20px;
+        margin-left: 200px;
+       a{
+        text-decoration: none;
+       }
+    }
+    .cards{
+        
+        
+        border: 2px solid black;
+        width: 400px;
+        margin-left: 600px;
+        margin-bottom: 20px;
+        img{
+           width: 100%;
+           height: auto;
+           padding-bottom: 5px;
+        }
+        h1{
+            text-align: center;
+            font-size: 20px;
+        }
+        p{
+            margin-left: 5px;
+            margin-right: 5px;
+            font-size: 20px;
+            text-align:justify;
+            width: fit-content;
+            
+            
+        }
+        a{
+            margin-left: 20px;
+            font-size: 20px;
+            text-decoration: none;
+            text-align: left;
+        }
+        p{
+            #date{
+                margin-left:100px ;
+            }
+        }
+}
+
+}
+.footer{
+    background-color:navy;
+    text-align: center;
+    color: white;
+    padding-bottom: 70px;
+    font-size: 20px;
+    #eat{
+        text-align: center;
+        border-bottom: 1px solid white;
+        text-transform: uppercase;
+    }
+}
